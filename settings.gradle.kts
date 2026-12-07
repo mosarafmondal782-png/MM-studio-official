@@ -1,3 +1,4 @@
+
 pluginManagement {
     repositories {
         google()
@@ -12,6 +13,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-
 rootProject.name = "WebViewLiveWallpaper"
 include(":app")
