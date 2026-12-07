@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">60 Years Live Wallpaper</string>
+    <string name="wallpaper_label">60 Years Life Countdown</string>
+    <string name="wallpaper_description">AMOLED 60-Year Life Countdown Live Wallpaper with Portrait</string>
+    <string name="btn_set_wallpaper">Set as Live Wallpaper</string>
+    <string name="btn_pick_html">Load Another HTML</string>
+    <string name="btn_load_url">Load URL</string>
+    <string name="btn_reset_default">Reset Default</string>
+    <string name="hint_url">Enter website URL (https://...)</string>
+</resources>
